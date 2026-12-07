@@ -63,7 +63,9 @@ ylabel('Phase (Radians)');
 title('Phase Spectrum');
 
 # OUTPUT: 
-![Uploading image.png…]()
+<img width="2560" height="2097" alt="WhatsApp Image 2026-12-07 at 9 05 47 PM" src="https://github.com/user-attachments/assets/0432b4e9-45fd-4cad-a8a0-b2e1fafa4c4d" />
+
+
 
 
 # RESULT: 
